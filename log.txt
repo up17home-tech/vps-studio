@@ -1,0 +1,27 @@
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Fetching 18 files:   0%|          | 0/18 [00:00<?, ?it/s]Fetching 18 files:  17%|█▋        | 3/18 [00:00<00:00, 28.63it/s]Fetching 18 files:  56%|█████▌    | 10/18 [00:00<00:00, 51.50it/s]Fetching 18 files:  89%|████████▉ | 16/18 [00:05<00:00,  2.33it/s]Fetching 18 files:  89%|████████▉ | 16/18 [00:19<00:00,  2.33it/s]Fetching 18 files:  94%|█████████▍| 17/18 [00:20<00:01,  1.94s/it]Fetching 18 files: 100%|██████████| 18/18 [00:41<00:00,  4.36s/it]Fetching 18 files: 100%|██████████| 18/18 [00:41<00:00,  2.29s/it]
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:02,  1.85it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 3240.35it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:01,  2.45it/s]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:  29%|██▉       | 152/517 [00:00<00:00, 1401.02it/s][A
+Loading weights:  58%|█████▊    | 301/517 [00:00<00:00, 1451.53it/s][A
+Loading weights:  86%|████████▋ | 447/517 [00:00<00:00, 1371.92it/s][ALoading weights: 100%|██████████| 517/517 [00:00<00:00, 1442.96it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  3.20it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.82it/s]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:05<00:17,  6.00s/it] 50%|█████     | 2/4 [00:11<00:11,  5.90s/it] 75%|███████▌  | 3/4 [00:17<00:05,  5.87s/it]100%|██████████| 4/4 [00:23<00:00,  5.94s/it]100%|██████████| 4/4 [00:23<00:00,  5.93s/it]
+seed 5 34.0 s
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:05<00:17,  5.83s/it] 50%|█████     | 2/4 [00:11<00:11,  5.84s/it] 75%|███████▌  | 3/4 [00:17<00:05,  5.92s/it]100%|██████████| 4/4 [00:23<00:00,  5.95s/it]100%|██████████| 4/4 [00:23<00:00,  5.92s/it]
+seed 19 34.0 s
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:05<00:17,  5.81s/it] 50%|█████     | 2/4 [00:11<00:11,  5.79s/it] 75%|███████▌  | 3/4 [00:17<00:05,  5.80s/it]100%|██████████| 4/4 [00:23<00:00,  5.78s/it]100%|██████████| 4/4 [00:23<00:00,  5.79s/it]
+seed 42 33.6 s
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:05<00:17,  5.88s/it] 50%|█████     | 2/4 [00:11<00:11,  5.85s/it] 75%|███████▌  | 3/4 [00:17<00:05,  5.87s/it]100%|██████████| 4/4 [00:23<00:00,  5.84s/it]100%|██████████| 4/4 [00:23<00:00,  5.85s/it]
+seed 77 33.7 s
