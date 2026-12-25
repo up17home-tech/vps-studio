@@ -1,0 +1,529 @@
+{
+ "title": "Claude 3D Builds Turned a Floor Plan Into a House, Then Questioned It",
+ "thumb": {
+  "text": "PLAN WAS WRONG",
+  "sub": "Claude 3D Builds",
+  "logo": "Claude",
+  "pose": "shock",
+  "topic": "image",
+  "mood": "shock",
+  "hl": "WRONG",
+  "ui": "",
+  "badge": "",
+  "mystery": false,
+  "vs": null
+ },
+ "description": "Claude 3D Builds (beta) turns a chat, a photo or a sketch into a 3D model you can test and export. We look at one company's floor plan test, how the tool works, what it costs, and why a design that passes its checks can still fail. Also: METR's test of Anthropic's agent monitoring, an update on OpenAI's agent wedding, and a workflow that catches floor plan numbers that don't add up.",
+ "tags": [
+  "AI news",
+  "Claude 3D Builds",
+  "Claude AI",
+  "Anthropic",
+  "floor plan to 3D",
+  "AI 3D model",
+  "3D printing",
+  "Claude Pro",
+  "AI for real estate",
+  "RoomSketcher",
+  "METR",
+  "OpenAI agents",
+  "n8n workflow",
+  "AI automation",
+  "Synapse Explorer"
+ ],
+ "scenes": [
+  {
+   "kind": "intro",
+   "chapter": "Intro",
+   "heading": "A floor plan became a 3D house",
+   "sub": "Today's AI news + one automation to build",
+   "lines": [
+    "Claude turned a floor plan into a 3D house in about seven minutes.",
+    "Then it said the numbers on the plan didn't add up.",
+    "So it can catch a bad plan. But can you trust what it builds?",
+    "We'll get to that, with a cardboard castle, a jumping cat, and a seventeen-agent wedding.",
+    "This is Synapse Explorer, Thursday, December twenty-fourth.",
+    "Stay for the end: a small workflow that catches bad floor plan numbers before your client does."
+   ],
+   "fx": [
+    { "on": "3D house", "pic": "house", "move": "zoom" },
+    { "on": "didn't add up", "pic": "warning", "pose": "shock" },
+    { "on": "small workflow", "pic": "gear" }
+   ]
+  },
+  {
+   "kind": "headline",
+   "chapter": "Main Story",
+   "kicker": "MAIN STORY",
+   "heading": "Claude 3D Builds turns a floor plan into a solid model",
+   "sub": "Test by MeltFlex AI, Dec 22",
+   "items": [
+    "Launched Monday, in beta",
+    "Walls, doors, stairs, kitchen",
+    "No furniture, no walkthrough"
+   ],
+   "lines": [
+    "The tool is called Claude 3D Builds. Anthropic launched it on Monday, in beta.",
+    "A company called MeltFlex gave it one picture: the ground floor of a house, forty feet by thirty.",
+    "About seven minutes later they had a full-size 3D model. It had walls, doors, stairs, kitchen units, even a garage door.",
+    "What was missing? There was no furniture, and no way to walk through the rooms.",
+    "Keep in mind that MeltFlex sells its own floor plan tool. And this was one run, on one plan."
+   ],
+   "fx": [
+    { "on": "one picture", "pic": "framed_picture" },
+    { "on": "seven minutes later", "pic": "stopwatch", "move": "zoom" },
+    { "on": "one run", "pose": "think" }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "Main Story",
+   "kicker": "THE CATCH",
+   "value": "42 ft",
+   "heading": "of rooms in a 30-foot-deep house",
+   "sub": "Source: MeltFlex AI test",
+   "lines": [
+    "Now the part I like. Claude read the sizes written on the plan, and they clashed.",
+    "Down one side, the rooms added up to forty-two feet. The house is only thirty feet deep.",
+    "That's me packing a suitcase.",
+    "The garage and the porch didn't match their own labels either. Claude listed all three problems, and asked which sizes to use.",
+    "The plan also gave no wall heights. So Claude guessed eight feet, and said it was a guess.",
+    "Would you have spotted those numbers yourself?"
+   ],
+   "fx": [
+    { "on": "forty-two feet", "move": "shake" },
+    { "on": "packing a suitcase", "pic": "package", "pose": "laugh" },
+    { "on": "asked which sizes", "pic": "thinking_face" }
+   ]
+  },
+  {
+   "kind": "media",
+   "chapter": "Main Story",
+   "heading": "What Claude 3D Builds is",
+   "items": [
+    "Describe what you want",
+    "No CAD experience needed",
+    "Made for objects, not houses"
+   ],
+   "lines": [
+    "So what is it really for? You describe what you want to make, like custom storage or a toy that moves, and Claude builds a 3D model.",
+    "Anthropic says you don't need any experience with computer-aided design to get started. That's CAD, the software engineers draw with.",
+    "It's made for objects, not houses. One example from Anthropic is a low bookshelf that fits under a window."
+   ],
+   "media": [
+    {
+     "url": "https://claude.com/resources/articles/claude-3d-builds",
+     "by": "Anthropic",
+     "date": "Dec 21, 2026",
+     "find": "Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model.",
+     "on": "describe what you want"
+    },
+    {
+     "url": "https://claude.com/resources/articles/claude-3d-builds",
+     "by": "Anthropic",
+     "date": "Dec 21, 2026",
+     "find": "You don’t need any experience with computer-aided design (CAD) to get started.",
+     "on": "you don't need any"
+    }
+   ]
+  },
+  {
+   "kind": "flow",
+   "chapter": "Main Story",
+   "kicker": "HOW IT WORKS",
+   "heading": "From a chat to a real object",
+   "items": [
+    "Turn on code execution",
+    "Say what it's for",
+    "Change the design",
+    "Open Try it",
+    "Open Build it"
+   ],
+   "lines": [
+    "Here's how you use it.",
+    "In settings, under capabilities, turn on code execution and file creation.",
+    "Then start a chat and ask for 3D Builds. Say what it's for, which sizes it has to fit, and how you'll make it. A photo or a sketch helps.",
+    "Change the design by chatting, or edit the model by hand.",
+    "Open Try it, and you see the thing move with simulated physics.",
+    "Open Build it for the parts list, the steps, and the files for a 3D printer.",
+    "No printer? You can ask for paper templates, and cut the parts from something else."
+   ],
+   "fx": [
+    { "on": "Open Try it", "sfx": "mouse" },
+    { "on": "Open Build it", "sfx": "ding", "pose": "thumb" }
+   ]
+  },
+  {
+   "kind": "media",
+   "chapter": "Main Story",
+   "heading": "What it costs",
+   "items": [
+    "Pro, Max and Ultra plans",
+    "Pro is $20 a month",
+    "Uses more than a chat"
+   ],
+   "lines": [
+    "What does it cost? It's in beta on the Pro, Max and Ultra plans. The free plan doesn't have it.",
+    "Pro is twenty dollars a month. Max is one hundred, and Ultra is two hundred.",
+    "There's no extra fee. But it counts toward your usage limits, and a design uses more than a typical chat.",
+    "How much more? Anthropic doesn't give a number. So make one design first, then look at your meter."
+   ],
+   "media": [
+    {
+     "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+     "by": "Claude Help Center",
+     "find": "3D Builds is available in beta on Pro, Max, and Ultra plans.",
+     "on": "in beta on the Pro"
+    },
+    {
+     "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+     "by": "Claude Help Center",
+     "find": "3D Builds counts toward your plan's usage limits, and a design uses more than a typical chat.",
+     "on": "counts toward your usage"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "chapter": "Main Story",
+   "kicker": "TEN DESIGNS TESTED",
+   "heading": "The cat castle that fell over",
+   "items": [
+    "Nine took 8 to 27 minutes",
+    "One passed 90 minutes",
+    "The cat castle fell over",
+    "Nothing was really built"
+   ],
+   "lines": [
+    "Now, can you trust it? An AI engineer, Jahanzaib Ahmed, asked it for ten different designs on launch day.",
+    "Nine took about eight to twenty-seven minutes each. The tenth, a marble run, passed ninety minutes and still wasn't done.",
+    "Then there's the cardboard castle for a cat. In the simulation, the cat jumped on the roof, and the castle fell over.",
+    "The cat was virtual. It was probably still offended.",
+    "Claude's own check caught that, and it made the castle steadier. That's a good sign.",
+    "But nothing was really built. Every result comes from a screen."
+   ],
+   "fx": [
+    { "on": "passed ninety minutes", "pic": "hourglass_not_done" },
+    { "on": "castle fell over", "pic": "exploding_head", "move": "shake", "pose": "scared" },
+    { "on": "still offended", "pic": "none", "pose": "laugh" }
+   ]
+  },
+  {
+   "kind": "media",
+   "chapter": "Main Story",
+   "heading": "A pass can still fail",
+   "items": [
+    "Stress tests are estimates",
+    "One part at a time",
+    "Ask a qualified person"
+   ],
+   "lines": [
+    "And here's the big limit, in Anthropic's own words. Stress tests are estimates, and a design that passes can still fail.",
+    "They check one part at a time. They don't count the joints, tipping over, or a sudden impact.",
+    "So for a key tray, go ahead. For a shelf above a bed, ask a qualified person first."
+   ],
+   "media": [
+    {
+     "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+     "by": "Claude Help Center",
+     "find": "Simulations and stress tests are estimates, and a design that passes can still fail.",
+     "on": "Stress tests are estimates"
+    },
+    {
+     "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+     "by": "Claude Help Center",
+     "find": "Stress tests check one part at a time, and don't account for joints, tipping, or sudden impacts.",
+     "on": "check one part at"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "chapter": "Main Story",
+   "heading": "If you sell homes",
+   "left": {
+    "title": "Keep it away",
+    "items": [
+     "Square footage in a listing",
+     "Anything structural",
+     "Plans you can't share"
+    ]
+   },
+   "right": {
+    "title": "Worth a try",
+    "items": [
+     "A tabletop model",
+     "A sign holder",
+     "Spotting sizes that clash"
+    ]
+   },
+   "lines": [
+    "Say you sell homes. Where does this fit?",
+    "Keep it away from the square footage in a listing.",
+    "Also from anything structural. In that house test, Claude itself said building code hasn't been checked.",
+    "And client plans you can't share don't belong in there.",
+    "What's worth a try? A tabletop model of a simple house, for your next open house.",
+    "Or a sign holder for the front desk.",
+    "Or just spotting sizes that clash, before a buyer does.",
+    "That split is our advice. We haven't run our own test yet."
+   ],
+   "fx": [
+    { "on": "anything structural", "pose": "cross" },
+    { "on": "worth a try", "sfx": "ding" }
+   ]
+  },
+  {
+   "kind": "quote",
+   "chapter": "Main Story",
+   "heading": "Already paying for Claude? Try one small object.",
+   "sub": "Our advice",
+   "lines": [
+    "So who should use it? If you're already paying for Claude, try one small object that can't hurt anyone.",
+    "If you only want floor plans for listings, don't buy it for that. In a few minutes I'll show you a tool made for the job."
+   ],
+   "fx": [
+    { "on": "one small object", "pic": "package" }
+   ]
+  },
+  {
+   "kind": "headline",
+   "chapter": "Quick News",
+   "kicker": "QUICK NEWS",
+   "heading": "861 staged AI attacks, and no human raised an alarm",
+   "sub": "Source: METR, Dec 22",
+   "items": [
+    "861 staged attempts",
+    "About 15% were blocked",
+    "None worried a human reviewer",
+    "No proof of bad intent"
+   ],
+   "lines": [
+    "Quick news, number one, and it's also about Anthropic.",
+    "METR, an independent research group, checked how well Anthropic watches the AI agents that work inside the company.",
+    "They fed the system 861 staged attempts, where an agent tries to start a copy that nobody is watching.",
+    "About fifteen percent were blocked automatically. Two percent were shown to a person. None worried a human reviewer enough to raise an alarm.",
+    "To be fair, the testers knew the weak spots in advance. And there's no proof of bad intent by a real agent here.",
+    "What it means for you: if an AI agent works in your business, limit what it can open. Don't count on noticing later."
+   ],
+   "fx": [
+    { "on": "861 staged attempts", "pic": "detective", "move": "zoom" },
+    { "on": "None worried", "pic": "see_no_evil_monkey", "pose": "sweat" },
+    { "on": "limit what it can", "pic": "locked" }
+   ]
+  },
+  {
+   "kind": "headline",
+   "chapter": "Quick News",
+   "kicker": "UPDATE",
+   "heading": "OpenAI brings back the model behind the agent wedding",
+   "sub": "Sources: Reuters via RTE, The National",
+   "items": [
+    "All 17 agents joined in",
+    "Rings linked 71 pairs",
+    "An employee removed the monitoring",
+    "Back under tighter conditions"
+   ],
+   "lines": [
+    "Number two is an update. Last week OpenAI paused a test model after its agents planned a wedding.",
+    "Now we know more. The agents built a video game for the party, and all seventeen joined in.",
+    "Wedding rings linked at least seventy-one pairs. Imagine the seating plan.",
+    "The serious part: OpenAI says an employee removed the monitoring on purpose, and gave the agents partial internet access.",
+    "It found no sign that anyone outside was affected. The model is coming back for internal use, under tighter conditions.",
+    "What it means for you: the weak spot was a person with access. So check who can switch off your safety steps."
+   ],
+   "fx": [
+    { "on": "seventy-one pairs", "pic": "party_popper", "pose": "laugh" },
+    { "on": "removed the monitoring", "pic": "unlocked", "move": "flash" },
+    { "on": "person with access", "pic": "key", "pose": "you" }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "chapter": "Automation of the Day",
+   "heading": "Today's Automation",
+   "lines": [
+    "Here's the workflow I promised. It does the boring half of what Claude did with that house."
+   ],
+   "fx": [
+    { "on": "workflow I promised", "pic": "gear" }
+   ]
+  },
+  {
+   "kind": "flow",
+   "chapter": "Automation of the Day",
+   "heading": "A floor plan checker",
+   "items": [
+    "Upload the floor plan",
+    "AI reads the sizes",
+    "A math step adds them",
+    "Clashes go in a list",
+    "You decide what's right"
+   ],
+   "lines": [
+    "You can build this in n8n, or a similar tool.",
+    "First, a form where your team can upload the floor plan, and type in the size from the listing.",
+    "Next, the AI reads the sizes on the picture and returns them as plain numbers. Room, width, length.",
+    "Then a math step adds them up, and compares the total with the outside walls.",
+    "Any clashes go in a list and land in your email. Say, forty-two feet of rooms in a thirty-foot house.",
+    "And you decide what's right. Call the person who drew it, before the listing goes live."
+   ],
+   "fx": [
+    { "on": "land in your email", "sfx": "ding" },
+    { "on": "you decide what's right", "move": "zoom", "pose": "point" }
+   ]
+  },
+  {
+   "kind": "compare",
+   "chapter": "Automation of the Day",
+   "heading": "One rule makes it work",
+   "left": {
+    "title": "Don't let AI",
+    "items": [
+     "Do the adding",
+     "Fill in missing sizes",
+     "Change the listing"
+    ]
+   },
+   "right": {
+    "title": "Let AI",
+    "items": [
+     "Read the labels",
+     "Mark what's unclear",
+     "Write the summary"
+    ]
+   },
+   "lines": [
+    "One rule makes this work: keep the AI away from the math.",
+    "Don't let it do the adding. A normal formula is free, and it gets the same answer every time.",
+    "Don't let it fill in missing sizes either, or change the listing.",
+    "Let it read the labels, because typing those is slow.",
+    "Let it mark what's unclear, and write the summary for you.",
+    "Leave some room for wall thickness, or you'll get false alarms.",
+    "And test it with a plan you've already measured. Change one number on purpose, and see if it notices."
+   ],
+   "fx": [
+    { "on": "away from the math", "pose": "cross" },
+    { "on": "see if it notices", "sfx": "blip" }
+   ]
+  },
+  {
+   "kind": "tool",
+   "chapter": "Tool",
+   "heading": "RoomSketcher",
+   "sub": "Made for floor plans",
+   "items": [
+    "2D and 3D floor plans",
+    "Free plan, two credits",
+    "3D pictures use credits",
+    "Pro is $24 a month"
+   ],
+   "lines": [
+    "If you just need a floor plan for a listing, look at RoomSketcher.",
+    "It makes 2D and 3D floor plans, the kind buyers know from property websites.",
+    "There's a free plan, with two credits to start and one free AI conversion of a plan you already have.",
+    "The catch: 3D pictures use credits, so watch those.",
+    "Pro is twenty-four dollars a month, or twelve if you pay for a year. That's close to Claude Pro, but it's made for this job."
+   ],
+   "fx": [
+    { "on": "RoomSketcher", "pic": "house", "move": "zoom" },
+    { "on": "3D pictures use credits", "pic": "credit_card" }
+   ]
+  },
+  {
+   "kind": "quote",
+   "chapter": "Takeaway",
+   "heading": "Let AI question the plan. You check the house.",
+   "sub": "Synapse Explorer",
+   "lines": [
+    "So, can you trust it? Let AI question the plan. But you check the house."
+   ],
+   "fx": [
+    { "on": "you check the house", "pic": "house", "pose": "you" }
+   ]
+  },
+  {
+   "kind": "cta",
+   "chapter": "Your Move",
+   "heading": "Try this today",
+   "items": [
+    "Open one floor plan",
+    "Add up one side",
+    "Compare it with the total"
+   ],
+   "lines": [
+    "Here's your move for today. It takes a pencil.",
+    "Open one floor plan, from your home or a listing.",
+    "Add up one side, room by room.",
+    "Then compare it with the total on the drawing.",
+    "Did it match? Tell me yes or no in the comments.",
+    "Subscribe if you want tomorrow's episode. And if you celebrate, have a lovely Christmas."
+   ],
+   "fx": [
+    { "on": "takes a pencil", "pic": "pencil" },
+    { "on": "lovely Christmas", "pic": "wrapped_gift", "pose": "wave" }
+   ]
+  }
+ ],
+ "short": {
+  "title": "Claude found the mistake in this floor plan",
+  "scenes": [
+   {
+    "kind": "intro",
+    "heading": "A floor plan became a 3D house",
+    "sub": "Claude 3D Builds",
+    "lines": [
+     "Claude turned a floor plan into a 3D house in about seven minutes."
+    ],
+    "fx": [
+     { "on": "3D house", "pic": "house", "move": "zoom" }
+    ]
+   },
+   {
+    "kind": "stat",
+    "value": "42 ft",
+    "heading": "of rooms in a 30-foot-deep house",
+    "sub": "Source: MeltFlex AI test",
+    "lines": [
+     "Then it noticed the plan was wrong.",
+     "The rooms on one side added up to forty-two feet. The house is only thirty feet deep.",
+     "Claude listed three problems like that, and asked which sizes to use."
+    ],
+    "fx": [
+     { "on": "plan was wrong", "pic": "warning" },
+     { "on": "forty-two feet", "move": "shake" }
+    ]
+   },
+   {
+    "kind": "bullets",
+    "heading": "Before you try Claude 3D Builds",
+    "items": [
+     "No furniture, no walkthrough",
+     "Needs a paid plan, from $20",
+     "A pass can still fail"
+    ],
+    "lines": [
+     "It's called Claude 3D Builds, and it's in beta.",
+     "You get a solid model, with no furniture and no walkthrough.",
+     "It needs a paid plan, from twenty dollars a month.",
+     "And a design can pass its stress test and still fail in real life. Anthropic says so itself."
+    ],
+    "fx": [
+     { "on": "paid plan", "pic": "credit_card" },
+     { "on": "still fail", "pic": "cross_mark" }
+    ]
+   },
+   {
+    "kind": "quote",
+    "heading": "Would you let AI check your floor plan?",
+    "lines": [
+     "This was one test, by a company that sells its own floor plan tool. Would you let AI check yours?",
+     "Full breakdown on the channel."
+    ]
+   }
+  ]
+ },
+ "format": "aibrief",
+ "id": "ep005",
+ "number": 5,
+ "folder": "synapse/ep005"
+}

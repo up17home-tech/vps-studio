@@ -1,0 +1,463 @@
+{
+ "b4c79e784189": {
+  "ok": false,
+  "error": "the page answered with error 404"
+ },
+ "fc4c736436b6": {
+  "ok": true,
+  "file": "fc4c736436b6.mp4",
+  "last": "fc4c736436b6-end.jpg",
+  "w": 1920,
+  "h": 1080,
+  "secs": 5,
+  "bg": "rgb(255, 255, 255)",
+  "marks": [],
+  "view": {
+   "x": 0,
+   "y": 20.2,
+   "w": 1920
+  },
+  "source": "Meta demo clip, about.fb.com, Dec 21, 2026",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "name": "Muse-Network-x-Shared-Spaces_Header.mp4",
+  "len": 25,
+  "clips": [
+   "Muse-Network-x-Shared-Spaces_Header.mp4",
+   "01_-Muse-Network-Video-Tutorial.mp4",
+   "02_-Shared-Spaces-Tutorial-1.mp4"
+  ],
+  "notes": []
+ },
+ "9235a5b363ab": {
+  "ok": false,
+  "error": "this sentence is not on the page: \"Friday works better for everybody in the whole house.\". Closest on the page: \"It would become the most valuable target in the system, for breaching privacy and for prompt injection.\""
+ },
+ "d25930bf64cb": {
+  "ok": true,
+  "file": "d25930bf64cb.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 30,
+      "y": 634.8,
+      "w": 566.5,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": -15,
+     "y": 459.3,
+     "w": 890
+    }
+   }
+  ],
+  "source": "Meta, about.fb.com, Dec 21, 2026",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "notes": []
+ },
+ "61e4d3de909c": {
+  "ok": false,
+  "error": "no clip called \"no-such-clip\". On the page: Muse-Network-x-Shared-Spaces_Header.mp4, 01_-Muse-Network-Video-Tutorial.mp4, 02_-Shared-Spaces-Tutorial-1.mp4"
+ },
+ "c836e50a83ed": {
+  "ok": true,
+  "file": "c836e50a83ed.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 235.9,
+      "y": 661.5,
+      "w": 580.4,
+      "h": 23
+     },
+     {
+      "x": 30,
+      "y": 688.5,
+      "w": 603.1,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": -15,
+     "y": 459.1,
+     "w": 890
+    }
+   }
+  ],
+  "source": "Meta, about.fb.com, Dec 21, 2026",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "notes": []
+ },
+ "de298735818c": {
+  "ok": true,
+  "file": "de298735818c.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 32,
+      "y": 520,
+      "w": 291.6,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 301.1,
+     "w": 886
+    }
+   },
+   {
+    "rects": [
+     {
+      "x": 32,
+      "y": 705,
+      "w": 170.1,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 475.1,
+     "w": 886
+    }
+   },
+   {
+    "rects": [
+     {
+      "x": 32,
+      "y": 803,
+      "w": 202.3,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 573.1,
+     "w": 886
+    }
+   }
+  ],
+  "source": "Meta Help Centre, meta.com, checked Dec 23, 2026",
+  "url": "https://www.meta.com/help/subscriptions/1021145227643680/",
+  "notes": [
+   "Muse and Muse subscriptions are in limited testing and aren’t available in all locations yet."
+  ]
+ },
+ "8fd6bf6f6815": {
+  "ok": true,
+  "file": "8fd6bf6f6815.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 522.6,
+      "y": 679,
+      "w": 292.3,
+      "h": 19
+     },
+     {
+      "x": 32,
+      "y": 701,
+      "w": 309.1,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 460.1,
+     "w": 886
+    }
+   }
+  ],
+  "source": "Meta Help Centre, meta.com, checked Dec 23, 2026",
+  "url": "https://www.meta.com/help/subscriptions/1021145227643680/",
+  "notes": [
+   "Muse and Muse subscriptions are in limited testing and aren’t available in all locations yet."
+  ]
+ },
+ "876b2ccee07d": {
+  "ok": true,
+  "file": "876b2ccee07d.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 30,
+      "y": 621.2,
+      "w": 746.5,
+      "h": 23
+     },
+     {
+      "x": 30,
+      "y": 648.2,
+      "w": 140,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": -15,
+     "y": 459.3,
+     "w": 890
+    }
+   }
+  ],
+  "source": "Meta, about.fb.com, Dec 21, 2026",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "notes": []
+ },
+ "83108f459b88": {
+  "ok": true,
+  "file": "83108f459b88.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(252, 252, 252)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 295.2,
+      "y": 675.7,
+      "w": 376.8,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": 19,
+     "y": 465.2,
+     "w": 822
+    }
+   },
+   {
+    "rects": [
+     {
+      "x": 141.5,
+      "y": 727.7,
+      "w": 381.4,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": 19,
+     "y": 465.2,
+     "w": 822
+    }
+   }
+  ],
+  "source": "Meta, muse.ai, Dec 21, 2026",
+  "url": "https://muse.ai/blog/how-we-built-muse-network",
+  "notes": []
+ },
+ "ad4df91e849d": {
+  "ok": true,
+  "file": "ad4df91e849d.mp4",
+  "last": "ad4df91e849d-end.jpg",
+  "w": 1918,
+  "h": 1672,
+  "secs": 5,
+  "bg": "rgb(242, 243, 247)",
+  "marks": [],
+  "view": {
+   "x": -585.1,
+   "y": 0,
+   "w": 3088.1
+  },
+  "source": "Meta demo clip, about.fb.com, Dec 21, 2026",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "name": "01_-Muse-Network-Video-Tutorial.mp4",
+  "len": 15,
+  "clips": [
+   "Muse-Network-x-Shared-Spaces_Header.mp4",
+   "01_-Muse-Network-Video-Tutorial.mp4",
+   "02_-Shared-Spaces-Tutorial-1.mp4"
+  ],
+  "notes": []
+ },
+ "7ed373cbb370": {
+  "ok": true,
+  "file": "7ed373cbb370.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 213,
+      "y": 688.2,
+      "w": 612.8,
+      "h": 23
+     },
+     {
+      "x": 30,
+      "y": 715.2,
+      "w": 45.8,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": -15,
+     "y": 458.8,
+     "w": 890
+    }
+   }
+  ],
+  "source": "Meta, about.fb.com, Dec 21, 2026",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "notes": []
+ },
+ "38f43ecd2738": {
+  "ok": true,
+  "file": "38f43ecd2738.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(252, 252, 252)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 422.3,
+      "y": 713.7,
+      "w": 337.5,
+      "h": 23
+     },
+     {
+      "x": 64,
+      "y": 739.7,
+      "w": 189,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": 19,
+     "y": 477.2,
+     "w": 822
+    }
+   }
+  ],
+  "source": "Meta, muse.ai, Dec 21, 2026",
+  "url": "https://muse.ai/blog/how-we-built-muse-network",
+  "notes": []
+ },
+ "27f52c93d5f0": {
+  "ok": true,
+  "file": "27f52c93d5f0.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 32,
+      "y": 520,
+      "w": 291.6,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 301.1,
+     "w": 886
+    }
+   },
+   {
+    "rects": [
+     {
+      "x": 327,
+      "y": 520,
+      "w": 489.6,
+      "h": 19
+     },
+     {
+      "x": 32,
+      "y": 542,
+      "w": 440.3,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 301.1,
+     "w": 886
+    }
+   }
+  ],
+  "source": "Meta Help Centre, meta.com, checked Dec 23, 2026",
+  "url": "https://www.meta.com/help/subscriptions/1021145227643680/",
+  "notes": [
+   "Muse and Muse subscriptions are in limited testing and aren’t available in all locations yet."
+  ]
+ },
+ "08602e84f008": {
+  "ok": true,
+  "file": "08602e84f008.jpg",
+  "w": 860,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 32,
+      "y": 690,
+      "w": 170.1,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 460.1,
+     "w": 886
+    }
+   },
+   {
+    "rects": [
+     {
+      "x": 32,
+      "y": 788,
+      "w": 202.3,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -13,
+     "y": 558.1,
+     "w": 886
+    }
+   }
+  ],
+  "source": "Meta Help Centre, meta.com, checked Dec 23, 2026",
+  "url": "https://www.meta.com/help/subscriptions/1021145227643680/",
+  "notes": [
+   "Muse and Muse subscriptions are in limited testing and aren’t available in all locations yet."
+  ]
+ }
+}

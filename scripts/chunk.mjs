@@ -9,7 +9,7 @@ import path from "node:path";
 
 const [jobFile, idx, count] = process.argv.slice(2);
 const job = JSON.parse(readFileSync(jobFile, "utf8"));
-const inputProps = job.props || {};
+const inputProps = { ...(job.props || {}), ...(process.argv[3] === "audio" ? { audioOnly: true } : {}) };
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
 const composition = await selectComposition({ serveUrl, id: job.comp, inputProps });
 
