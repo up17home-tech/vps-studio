@@ -1,0 +1,121 @@
++ date
+Fri Dec 25 15:50:08 UTC 2026
++ free -g
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+Swap:              2           0           2
++ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   59G   86G  41% /
++ sudo swapoff -a
++ sudo fallocate -l 14G /mnt/sw2
++ sudo chmod 600 /mnt/sw2
++ sudo mkswap /mnt/sw2
+Setting up swapspace version 1, size = 14 GiB (15032381440 bytes)
+no label, UUID=27eb38c1-cd2b-4f6a-858e-abea8f209e1e
++ sudo swapon /mnt/sw2
++ free -g
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+Swap:             13           0          13
++ git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5 /tmp/ace
++ pip install -q uv
++ uv venv -q -p 3.12 /tmp/v
++ . /tmp/v/bin/activate
+++ '[' -n x ']'
+++ '[' /tmp/v/bin/activate = run.sh ']'
+++ '[' false = true ']'
+++ deactivate nondestructive
+++ unset -f pydoc
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ hash -r
+++ '[' -z '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/tmp/v
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV
+++ '[' false = true ']'
+++ _OLD_VIRTUAL_PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=/tmp/v/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' x '!=' x ']'
++++ basename /tmp/v
+++ VIRTUAL_ENV_PROMPT=v
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(v) '
+++ export PS1
+++ alias pydoc
+++ true
+++ hash -r
++ uv pip install -q torch==2.10.0 torchvision torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu
++ grep -vE '^#|extra-index|^torch(vision|audio)?[=>]|flash|triton|mlx|tensorboard|torchao; |modelscope' /tmp/ace/requirements.txt
++ uv pip install -q -r /tmp/r.txt modelscope huggingface_hub
++ EX=
++ '[' dit = dit ']'
++ EX='--exclude acestep-5Hz-lm-1.7B/*'
++ hf download ACE-Step/Ace-Step1.5 --local-dir /tmp/ace/checkpoints --exclude 'acestep-5Hz-lm-1.7B/*'
++ tail -1
+Fetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]Still waiting to acquire lock on /tmp/ace/checkpoints/.cache/huggingface/.gitignore.lock (elapsed: 0.2 seconds)
+Downloading 'Qwen3-Embedding-0.6B/special_tokens_map.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/ahkChHUJFxEmOdq5GDFEmerRzCY=.ac23c0aaa2434523c494330aeb79c58395378103.incomplete'
+Downloading 'Qwen3-Embedding-0.6B/model.safetensors' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/xGOKKLRSlIhH692hSVvI1-gpoa8=.0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd.incomplete'
+Downloading 'Qwen3-Embedding-0.6B/added_tokens.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/SeqzFlf9ZNZ3or_wZAOIdsM3Yxw=.b54f9135e44c1e81047e8d05cb027af8bc039eed.incomplete'
+Downloading 'Qwen3-Embedding-0.6B/tokenizer.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/special_tokens_map.json
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/added_tokens.json
+Downloading 'Qwen3-Embedding-0.6B/merges.txt' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/PtHk0z_I45atnj23IIRhTExwT3w=.31349551d90c7606f325fe0f11bbb8bd5fa0d7c7.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/merges.txt
+Downloading 'Qwen3-Embedding-0.6B/tokenizer_config.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/vzaExXFZNBay89bvlQv-ZcI6BTg=.ddaf69808214a44fdd26d3785b66c1367c78277a.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/tokenizer_config.json
+Downloading 'Qwen3-Embedding-0.6B/vocab.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Downloading 'Qwen3-Embedding-0.6B/config.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/8_PA_wEVGiVa2goH2H4KQOQpvVY=.21bd712c76114dc22587c6eeb84ab64186c9d245.incomplete'
+Downloading 'Qwen3-Embedding-0.6B/chat_template.jinja' to '/tmp/ace/checkpoints/.cache/huggingface/download/Qwen3-Embedding-0.6B/yIUQ6Jg7XpBWXEkozaEkS2ih05g=.699ff8df401fe4788525e9c1f9b86a99eadd6230.incomplete'
+Downloading '.gitattributes' to '/tmp/ace/checkpoints/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a8d4cbb214bda0ce6b6e4453c02ca1a826b9f08a.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/config.json
+Download complete. Moving file to /tmp/ace/checkpoints/.gitattributes
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/chat_template.jinja
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/vocab.json
+Fetching 19 files:  42%|████▏     | 8/19 [00:00<00:00, 21.36it/s]Downloading 'README.md' to '/tmp/ace/checkpoints/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.a3115cec283fbdc2d500aa50fdffac3c87e6689a.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/README.md
+Downloading 'acestep-v15-turbo/config.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/acestep-v15-turbo/8_PA_wEVGiVa2goH2H4KQOQpvVY=.6a0b5c09a654614302947fd1d7041f7ed0764d8c.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/acestep-v15-turbo/config.json
+Downloading 'acestep-v15-turbo/configuration_acestep_v15.py' to '/tmp/ace/checkpoints/.cache/huggingface/download/acestep-v15-turbo/s_rIei101rwLAcQoqVZX_A48m88=.965a1b73afb1c89d0959c7d80691e487fdfde505.incomplete'
+Downloading 'acestep-v15-turbo/modeling_acestep_v15_turbo.py' to '/tmp/ace/checkpoints/.cache/huggingface/download/acestep-v15-turbo/8qLdnJmEZoE-7iosGJOi0n0Nzu0=.fa1162a5a01cc45c7959f3c531e2a8272ca05104.incomplete'
+Downloading 'acestep-v15-turbo/model.safetensors' to '/tmp/ace/checkpoints/.cache/huggingface/download/acestep-v15-turbo/xGOKKLRSlIhH692hSVvI1-gpoa8=.3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/acestep-v15-turbo/configuration_acestep_v15.py
+Download complete. Moving file to /tmp/ace/checkpoints/acestep-v15-turbo/modeling_acestep_v15_turbo.py
+Downloading 'acestep-v15-turbo/silence_latent.pt' to '/tmp/ace/checkpoints/.cache/huggingface/download/acestep-v15-turbo/ElRBWWI5TCuATnn_R9vwcjBPCHE=.a778e9dd942f5e8b2c09c55370782d318834432b03dabbcdf70e6ed49ad6358b.incomplete'
+Downloading 'config.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.6a0b5c09a654614302947fd1d7041f7ed0764d8c.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/config.json
+Downloading 'vae/config.json' to '/tmp/ace/checkpoints/.cache/huggingface/download/vae/8_PA_wEVGiVa2goH2H4KQOQpvVY=.f49eb7b261dde15ed29c0fa1e790251dcecbd280.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/vae/config.json
+Downloading 'vae/diffusion_pytorch_model.safetensors' to '/tmp/ace/checkpoints/.cache/huggingface/download/vae/4SfAgk9U607e8pVunEB9nSiU10k=.da17edb604c40deaf09e9b24974e590d1ca83a374070e5d0884cfa4bed9a99b0.incomplete'
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/tokenizer.json
+Download complete. Moving file to /tmp/ace/checkpoints/acestep-v15-turbo/silence_latent.pt
+Fetching 19 files:  84%|████████▍ | 16/19 [00:03<00:00,  4.76it/s]Download complete. Moving file to /tmp/ace/checkpoints/vae/diffusion_pytorch_model.safetensors
+Download complete. Moving file to /tmp/ace/checkpoints/Qwen3-Embedding-0.6B/model.safetensors
+Fetching 19 files:  95%|█████████▍| 18/19 [00:20<00:01,  1.11s/it]Download complete. Moving file to /tmp/ace/checkpoints/acestep-v15-turbo/model.safetensors
+Fetching 19 files: 100%|██████████| 19/19 [00:39<00:00,  2.10s/it]Fetching 19 files: 100%|██████████| 19/19 [00:39<00:00,  2.10s/it]
+/tmp/ace/checkpoints
++ date
+Fri Dec 25 15:50:57 UTC 2026
++ ls /tmp/ace/checkpoints
+Qwen3-Embedding-0.6B
+README.md
+acestep-v15-turbo
+config.json
+vae
++ timeout 2150 python gen.py
+python: can't open file '/home/runner/work/vps-studio/vps-studio/gen.py': [Errno 2] No such file or directory
++ date
+Fri Dec 25 15:50:57 UTC 2026
++ free -g
+               total        used        free      shared  buff/cache   available
+Mem:              15           1           3           0          10          13
+Swap:             13           0          13
