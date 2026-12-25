@@ -1,0 +1,1 @@
+mkdir -p out; ffmpeg -nostdin -v error -y -i in/wedding-dj-teaser-v2.mp4 -c:v libx264 -b:v 4000k -maxrate 6000k -bufsize 9000k -preset medium -pix_fmt yuv420p -c:a copy -movflags +faststart out/wedding-dj-teaser-phone.mp4
