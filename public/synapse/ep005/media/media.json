@@ -1,0 +1,270 @@
+{
+ "82d1d0ac7415": {
+  "ok": true,
+  "file": "82d1d0ac7415.jpg",
+  "w": 536,
+  "h": 1400,
+  "bg": "rgb(250, 249, 245)",
+  "dark": false,
+  "wide": {
+   "x": -120.6,
+   "y": 474.2,
+   "w": 777.2
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 38.2,
+      "y": 644.3,
+      "w": 445.2,
+      "h": 23
+     },
+     {
+      "x": 38.2,
+      "y": 673.1,
+      "w": 455.3,
+      "h": 23
+     },
+     {
+      "x": 38.2,
+      "y": 701.9,
+      "w": 56.5,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": 0,
+     "y": 539.5,
+     "w": 536
+    },
+    "px": 47
+   }
+  ],
+  "source": "Anthropic, claude.com, Dec 21, 2026",
+  "url": "https://claude.com/resources/articles/claude-3d-builds",
+  "notes": [
+   "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+   "Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.",
+   "Available today in beta."
+  ]
+ },
+ "356ba3a4f02f": {
+  "ok": true,
+  "file": "356ba3a4f02f.jpg",
+  "w": 536,
+  "h": 1400,
+  "bg": "rgb(250, 249, 245)",
+  "dark": false,
+  "wide": {
+   "x": -120.6,
+   "y": 560.6,
+   "w": 777.2
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 290.5,
+      "y": 730.7,
+      "w": 159.7,
+      "h": 23
+     },
+     {
+      "x": 38.2,
+      "y": 759.5,
+      "w": 416.5,
+      "h": 23
+     },
+     {
+      "x": 38.2,
+      "y": 788.3,
+      "w": 98,
+      "h": 23
+     }
+    ],
+    "view": {
+     "x": 0,
+     "y": 625.9,
+     "w": 536
+    },
+    "px": 47
+   }
+  ],
+  "source": "Anthropic, claude.com, Dec 21, 2026",
+  "url": "https://claude.com/resources/articles/claude-3d-builds",
+  "notes": [
+   "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+   "Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.",
+   "Available today in beta."
+  ]
+ },
+ "b25dbf473871": {
+  "ok": true,
+  "file": "b25dbf473871.jpg",
+  "w": 447,
+  "h": 1400,
+  "bg": "rgba(232, 232, 232, 0.5)",
+  "dark": false,
+  "wide": {
+   "x": -103.5,
+   "y": 304.2,
+   "w": 653.9
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 37,
+      "y": 460,
+      "w": 355.8,
+      "h": 19
+     },
+     {
+      "x": 37,
+      "y": 483.3,
+      "w": 41.5,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -2,
+     "y": 359.1,
+     "w": 451
+    },
+    "px": 47
+   }
+  ],
+  "source": "Claude Help Center, support.claude.com, Dec 21, 2026",
+  "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+  "notes": [
+   "3D Builds is available in beta on Pro, Max, and Ultra plans."
+  ]
+ },
+ "e3d802023d5c": {
+  "ok": true,
+  "file": "e3d802023d5c.jpg",
+  "w": 447,
+  "h": 1400,
+  "bg": "rgb(250, 249, 245)",
+  "dark": false,
+  "wide": {
+   "x": -103.5,
+   "y": 511.3,
+   "w": 653.9
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 16,
+      "y": 667.2,
+      "w": 384.2,
+      "h": 19
+     },
+     {
+      "x": 16,
+      "y": 690.4,
+      "w": 259.3,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -2,
+     "y": 566.2,
+     "w": 451
+    },
+    "px": 47
+   }
+  ],
+  "source": "Claude Help Center, support.claude.com, Dec 21, 2026",
+  "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+  "notes": [
+   "3D Builds is available in beta on Pro, Max, and Ultra plans."
+  ]
+ },
+ "157535ac4c15": {
+  "ok": true,
+  "file": "157535ac4c15.jpg",
+  "w": 447,
+  "h": 1400,
+  "bg": "rgba(254, 237, 175, 0.5)",
+  "dark": false,
+  "wide": {
+   "x": -103.5,
+   "y": 453.3,
+   "w": 653.9
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 119,
+      "y": 609.2,
+      "w": 226.7,
+      "h": 19
+     },
+     {
+      "x": 37,
+      "y": 632.5,
+      "w": 333.9,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -2,
+     "y": 508.2,
+     "w": 451
+    },
+    "px": 47
+   }
+  ],
+  "source": "Claude Help Center, support.claude.com, Dec 21, 2026",
+  "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+  "notes": [
+   "3D Builds is available in beta on Pro, Max, and Ultra plans."
+  ]
+ },
+ "52ebe2a3dece": {
+  "ok": true,
+  "file": "52ebe2a3dece.jpg",
+  "w": 447,
+  "h": 1400,
+  "bg": "rgba(254, 237, 175, 0.5)",
+  "dark": false,
+  "wide": {
+   "x": -103.5,
+   "y": 499.8,
+   "w": 653.9
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 37,
+      "y": 655.7,
+      "w": 332.3,
+      "h": 19
+     },
+     {
+      "x": 37,
+      "y": 679,
+      "w": 319.8,
+      "h": 19
+     }
+    ],
+    "view": {
+     "x": -2,
+     "y": 554.7,
+     "w": 451
+    },
+    "px": 47
+   }
+  ],
+  "source": "Claude Help Center, support.claude.com, Dec 21, 2026",
+  "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+  "notes": [
+   "3D Builds is available in beta on Pro, Max, and Ultra plans."
+  ]
+ }
+}

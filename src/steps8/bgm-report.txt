@@ -1,0 +1,10 @@
+180.0 s, 172 bpm, 514 beats, drops: [9.125, 133.329]
+time   | SFX      | dB  | effect | kyun
+  0.12 | shutter  | -15 | quick zoom | intro beat
+  0.93 | shutter  | -15 | quick zoom | intro beat
+  1.65 | shutter  | -15 | quick zoom | intro beat
+  7.62 | riser    | -12 |  | drop se 1.5 s pehle
+  9.12 | bass_hit | -10 | white flash + zoom pulse | beat drop
+131.83 | riser    | -12 |  | drop se 1.5 s pehle
+133.33 | bass_hit | -10 | white flash + zoom pulse | beat drop
+rc 0

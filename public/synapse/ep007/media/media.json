@@ -1,0 +1,94 @@
+{
+ "4ffa8904c4ed": {
+  "ok": false,
+  "error": "the page answered with error 403"
+ },
+ "3448fee03256": {
+  "ok": false,
+  "error": "the page answered with error 403"
+ },
+ "d7598525d19f": {
+  "ok": false,
+  "error": "the page answered with error 403"
+ },
+ "5c2123c54411": {
+  "ok": true,
+  "file": "5c2123c54411.jpg",
+  "w": 506,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "wide": {
+   "x": -113.8,
+   "y": 403.1,
+   "w": 733.7
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 24,
+      "y": 577.6,
+      "w": 402.1,
+      "h": 20
+     },
+     {
+      "x": 24,
+      "y": 605.6,
+      "w": 83.3,
+      "h": 20
+     }
+    ],
+    "view": {
+     "x": 0,
+     "y": 464.7,
+     "w": 506
+    },
+    "px": 47
+   }
+  ],
+  "source": "OpenAI, deploymentsafety.openai.com, checked Dec 26, 2026",
+  "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+  "notes": []
+ },
+ "66eb9d103715": {
+  "ok": true,
+  "file": "66eb9d103715.jpg",
+  "w": 477,
+  "h": 1400,
+  "bg": "rgb(255, 255, 255)",
+  "dark": false,
+  "wide": {
+   "x": -107,
+   "y": 536.9,
+   "w": 691.1
+  },
+  "marks": [
+   {
+    "rects": [
+     {
+      "x": 157.4,
+      "y": 702,
+      "w": 248.5,
+      "h": 20
+     },
+     {
+      "x": 40,
+      "y": 726,
+      "w": 140,
+      "h": 20
+     }
+    ],
+    "view": {
+     "x": 0.2,
+     "y": 595,
+     "w": 476.6
+    },
+    "px": 47
+   }
+  ],
+  "source": "Google Help, support.google.com, checked Dec 26, 2026",
+  "url": "https://support.google.com/gemini/answer/18956635",
+  "notes": []
+ }
+}

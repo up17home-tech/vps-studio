@@ -1,0 +1,2 @@
+import { Composition, registerRoot } from "remotion"; import { PREWED_SBS_FRAMES, PrewedSbs } from "./PrewedSbs"; import { PREWED_FRAMES, PrewedFilm } from "./PrewedFilm";
+registerRoot(() => <><Composition id="PrewedFilm" component={PrewedFilm} durationInFrames={PREWED_FRAMES} fps={30} width={1080} height={1920} /><Composition id="PrewedSbs" component={PrewedSbs} durationInFrames={PREWED_SBS_FRAMES} fps={30} width={1080} height={1920} /></>);
